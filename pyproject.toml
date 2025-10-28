@@ -1,0 +1,12 @@
+[project]
+name = "git-repo-with-git-dep"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "tqdm",
+]
+
+[tool.uv.sources]
+tqdm = { git = "https://github.com/tqdm/tqdm" }
